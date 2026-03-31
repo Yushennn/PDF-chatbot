@@ -5,7 +5,7 @@ This is a local PDF chatbot powered by a Large Language Model. To ensure depende
 ## Architecture
 
 This project consists of two main components:
-1. **Model Server**: Deploys the `Qwen2.5-3B-Instruct-AWQ` model using `vLLM` to provide a high-performance inference API.
+1. **Model Server**: Deploys the `Qwen2.5-3B-Instruct-AWQ` model using `vLLM` to provide a inference API.
 2. **PDF Chatbot App**: An interactive frontend built with `Streamlit` that handles PDF parsing and dialogue logic.
 
 ## Prerequisites
@@ -76,7 +76,6 @@ source venv_app/bin/activate
 streamlit run chatpdf.py
 ```
 After execution, open http://localhost:8501 by your browser, where you can upload PDFs and start chatting with the bot.
-Use `ctrl + C` to end both terminal.
 
 ### Stopping the Services
 
